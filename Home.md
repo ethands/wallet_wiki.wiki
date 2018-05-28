@@ -13,19 +13,19 @@ websocket连接后发送令牌后才能获取信息， 连接后需要发送间�
 
 对于不属于自己的消息也需要发送回执， 如果发送过来的确认数小于已有数据的确认数，则应以确认数高的为准
 
-### 附录：测试网络及测试币获取地址
-## 以太坊&以太坊代币
+## 附录：测试网络及测试币获取地址
+### 以太坊&以太坊代币
 * 区块链浏览器： https://rinkeby.etherscan.io/
 * 测试币获取： https://faucet.rinkeby.io/
 
-## 比特币
+### 比特币
 * 区块链浏览器： https://testnet.blockexplorer.com/
 * 测试币获取： https://testnet.coinfaucet.eu/en/
 
-## 比特现金
+### 比特现金
 * 区块链浏览器： https://www.blocktrail.com/tBCC
 * 测试币获取： https://testnet.manu.backend.hamburg/bitcoin-cash-faucet
 
-## 恒星币
+### 恒星币
 * 区块链浏览器： http://testnet.stellarchain.io/
 * 测试币获取： https://friendbot.stellar.org/?addr={publicKey}
