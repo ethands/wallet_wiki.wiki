@@ -15,7 +15,7 @@ websocket连接后发送令牌后才能获取信息， 连接后需要发送间�
 ## 消息内容格式如下：
 {"type":"token/message/heart", "content":"字符串或json字符串"} 例如
 * `{"type":"heart", "content":"some heart message"}`
-* `{"type":"message", "content":"{"id":1, "depth":12}"} `
+* `{"type":"message", "content":"{\"id\":1, \"depth\":12}"} `
 
 ## 附录：测试网络及测试币获取地址
 ### 以太坊&以太坊代币
