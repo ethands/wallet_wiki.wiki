@@ -12,6 +12,11 @@ websocket连接后发送令牌后才能获取信息， 连接后需要发送间�
 * ` {"id":交易id（非transactionId， 直接取id字段即可）, "depth":确认数} `
 
 对于不属于自己的消息也需要发送回执， 如果发送过来的确认数小于已有数据的确认数，则应以确认数高的为准
+## 消息内容格式如下：
+{"type":"token/message/heart", "content":"字符串或json字符串"} 例如
+# {"type":"token/message/heart", "content":"字符串或json字符串"} 
+# {"type":"token/message/heart", "content":"字符串或json字符串"} 
+
 
 ## 附录：测试网络及测试币获取地址
 ### 以太坊&以太坊代币
