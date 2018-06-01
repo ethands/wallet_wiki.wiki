@@ -17,6 +17,8 @@ websocket连接后发送令牌后才能获取信息， 连接后需要发送间�
 * `{"type":"heart", "content":"some heart message"}`
 * `{"type":"message", "content":"{\"id\":1, \"depth\":12}"} `
 
+令牌错误时返回信息为 "token error". 这里考虑换成和接收端格式统一， 考虑改动是否过大
+
 ## 附录：测试网络及测试币获取地址
 ### 以太坊&以太坊代币
 * 区块链浏览器： https://rinkeby.etherscan.io/
