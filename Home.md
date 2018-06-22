@@ -40,8 +40,8 @@ websocket连接后发送令牌后才能获取信息， 连接后需要发送间�
 * 区块链浏览器： 暂缺
 * 测试币获取： 较为麻烦
 方式1： 联系开发人员
-方式2： 下载钱包: http://www.omnilayer.org/download.html
-        右键启动图标， 设置网络如"D:\Program Files\Omni Core\omnicore-qt.exe" -txindex -testnet
-        同步区块结束后， 生成一个地址， 并在https://testnet.coinfaucet.eu/en/ 将比特币汇入到生成的地址
-        在钱包中将比特币发送到 moneyqMan7uh8FqdCA2BV5yZ8qVrc9ikLP, 等待确认后该账户即可收到测试usdt
-        参考 https://github.com/OmniLayer/omnicore/issues/529
+方式2： * 下载钱包: http://www.omnilayer.org/download.html
+        * 右键启动图标， 设置网络如"D:\Program Files\Omni Core\omnicore-qt.exe" -txindex -testnet
+        * 同步区块结束后， 生成一个地址， 并在https://testnet.coinfaucet.eu/en/ 将比特币汇入到生成的地址
+        * 在钱包中将比特币发送到 moneyqMan7uh8FqdCA2BV5yZ8qVrc9ikLP, 等待确认后该账户即可收到测试usdt
+        * 参考 https://github.com/OmniLayer/omnicore/issues/529
