@@ -15,7 +15,8 @@ websocket连接后发送令牌后才能获取信息， 连接后需要发送间�
 ## 消息内容格式如下：
 {"type":"token/message/heart", "content":"字符串或json字符串"} 例如
 * `{"type":"heart", "content":"some heart message"}`
-* `{"type":"message", "content":"{\"id\":1, \"depth\":12}"} `
+* `{"type":"message", "content":"{\"id\":1, \"depth\":12,\"oprType\":\"withdraw\"}"} `
+* 6.26新增回执字段 oprType,由于内部地址转账只靠深度和id无法区分， 因此添加该字段
 
 令牌错误时返回信息为 "token error". 这里考虑换成和接收端格式统一， 考虑改动是否过大
 
