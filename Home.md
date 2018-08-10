@@ -3,11 +3,13 @@
 ### Swagger API
 http://45.195.202.209:1988/swagger-ui.html#/
 登录接口：
+
 {
   "imageCode": "",
   "password": "admin",
   "username": "admin"
 }
+
 获得token，token定时刷新（default:15 minutes）
 
 ### host: 服务器地址
