@@ -1,7 +1,9 @@
 # Welcome to the wallet_wiki wiki!
 
 ### Swagger API
-http://45.195.202.209:1988/swagger-ui.html#/
+<pre>
+http://ip:port/swagger-ui.html#/
+</pre>
 登录接口：
 <pre>
 {
