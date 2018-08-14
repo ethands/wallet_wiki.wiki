@@ -1,10 +1,12 @@
 # Welcome to the wallet_wiki wiki!
 
-### Swagger API
+## Swagger API
 <pre>
 http://ip:port/swagger-ui.html#/
 </pre>
-登录接口：
+
+### 1.获得token： /admin
+参数：
 <pre>
 {
   "imageCode": "",
@@ -12,8 +14,28 @@ http://ip:port/swagger-ui.html#/
   "username": "admin"
 }
 </pre>
-获得token，token定时刷新（default:15 minutes）
+获得token，token定时刷新（default:15 minutes）,用于其他接口的验证。
 
+### 2.刷新Token： /admin/refresh (可选)
+使用**获得token**接口中的refreshToken来刷新token。其中，refreshToken也会定时刷新（default 2 weeks）。
+
+### 3.批量获取地址：/token/{type}/account/{number}
+参数：
+* Authorization: Token
+* type: 币种（i.e. ETH）
+* number: 数量
+
+### 4.提现：/token/{type}/transaction
+参数：
+<pre>
+{
+  "to": "0x3aA1b05Cb42f0b63d23570E1Aa574e4008A7f1ac",
+  "transactionId": "order-9527",
+  "value": 0
+}
+</pre>
+
+## Websocket
 ### host: 服务器地址
 ### tokenType: 币种类型，如ETH,BTC， 不区分大小写
 
